@@ -1,6 +1,7 @@
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { getServiceData, ServiceProject } from "@/data/serviceData";
+import { Camera, Eye, HardDrive, Network, Settings, Smartphone, Video, Wrench } from "lucide-react";
 
 // ─── Icons ────────────────────────────────────────────────────────────────────
 
@@ -83,15 +84,250 @@ const HeroIcons: Record<string, () => JSX.Element> = {
       <polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" />
     </svg>
   ),
-};
 
-const FeatureIconMap: Record<string, () => JSX.Element> = {
-  default: () => (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" />
+  "cctv": () => (
+    <svg
+      width="48"
+      height="48"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M3 10.5L16.5 5l3 7.5L6 18z" />
+      <path d="M16.5 5l2.5-2 3 7.5-2.5 2" />
+      <path d="M6 18l-1 3" />
+      <path d="M10 16.5l1.5 3" />
+      <path d="M3 21h10" />
     </svg>
   ),
+
 };
+
+
+const makeIcon = (d: string) => () => (
+  <svg
+    width="20"
+    height="20"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.8"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <path d={d} />
+  </svg>
+);
+
+const FeatureIconMap: Record<string, () => JSX.Element> = {
+  // General / Default
+  default: makeIcon(
+    "M12 8v4l3 3 M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"
+  ),
+
+  // Hardware Support
+  laptop: makeIcon(
+    "M3 5h18v12H3z M2 21h20l-2-4H4l-2 4Z"
+  ),
+  monitor: makeIcon(
+    "M3 4h18v13H3z M12 17v4 M8 21h8"
+  ),
+  desktop: makeIcon(
+    "M3 3h18v14H3z M12 17v4 M8 21h8 M7 7h10"
+  ),
+  "device-laptop": makeIcon(
+    "M3 5h18v12H3z M2 21h20l-2-4H4l-2 4Z"
+  ),
+  printer: makeIcon(
+    "M6 9V3h12v6 M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2 M6 14h12v7H6z"
+  ),
+  cpu: makeIcon(
+    "M9 9h6v6H9z M9 2v3 M15 2v3 M9 19v3 M15 19v3 M2 9h3 M2 15h3 M19 9h3 M19 15h3 M5 5h14v14H5z"
+  ),
+  wrench: makeIcon(
+    "M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"
+  ),
+  tool: makeIcon(
+    "M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"
+  ),
+  settings: makeIcon(
+    "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.7 2.9-.2-.1a1.7 1.7 0 0 0-1.9.3l-.1.1h-3.4l-.1-.2a1.7 1.7 0 0 0-1.5-1.1 1.7 1.7 0 0 0-1.5 1.1l-.1.2H6l-.1-.2a1.7 1.7 0 0 0-1.9-.3l-.2.1-1.7-2.9.1-.1a1.7 1.7 0 0 0 .3-1.9l-.1-.2v-3.4l.2-.1a1.7 1.7 0 0 0 1.1-1.5 1.7 1.7 0 0 0-1.1-1.5l-.2-.1 1.7-2.9.2.1a1.7 1.7 0 0 0 1.9-.3l.1-.1h3.4l.1.2a1.7 1.7 0 0 0 1.5 1.1 1.7 1.7 0 0 0 1.5-1.1l.1-.2h3.4l.1.2a1.7 1.7 0 0 0 1.9.3l.2-.1 1.7 2.9-.1.1a1.7 1.7 0 0 0-.3 1.9l.1.2v3.4l-.2.1Z"
+  ),
+  adjustments: makeIcon(
+    "M4 21v-7 M4 10V3 M12 21v-9 M12 8V3 M20 21v-5 M20 12V3 M2 14h4 M10 8h4 M18 16h4"
+  ),
+
+  // Networking & Network Management
+  network: makeIcon(
+    "M12 5v6 M5 19h14 M12 11 5 19 M12 11l7 8 M12 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z M5 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z M19 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"
+  ),
+  router: makeIcon(
+    "M3 10h18v9H3z M7 14h.01 M11 14h.01 M15 14h.01 M8 10V6 M16 10V6 M6 6h12"
+  ),
+  wifi: makeIcon(
+    "M5 12.5a11 11 0 0 1 14 0 M8.5 16a5.5 5.5 0 0 1 7 0 M12 20h.01 M2 9a16 16 0 0 1 20 0"
+  ),
+  "speedboat": makeIcon(
+    "M3 15h18l-3 5H6l-3-5Z M7 15V9h10v6 M10 9V5h4v4 M2 21h20"
+  ),
+
+  // Cybersecurity & Network Security
+  shield: makeIcon(
+    "M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"
+  ),
+  "shield-lock": makeIcon(
+    "M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z M9 11h6v5H9z M10 11V9a2 2 0 1 1 4 0v2"
+  ),
+  "shield-check": makeIcon(
+    "M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z M9 12l2 2 4-4"
+  ),
+  "user-shield": makeIcon(
+    "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M19 12l3 1v3c0 2-1.5 3.5-3 4-1.5-.5-3-2-3-4v-3l3-1Z"
+  ),
+  lock: makeIcon(
+    "M5 11h14v10H5z M8 11V7a4 4 0 1 1 8 0v4"
+  ),
+  firewall: makeIcon(
+    "M3 5h18v14H3z M3 10h18 M3 15h18 M8 5v5 M16 5v5 M12 10v5 M7 15v4 M17 15v4"
+  ),
+  "scan-eye": makeIcon(
+    "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z M3 3h4 M3 3v4 M21 3h-4 M21 3v4 M3 21h4 M3 21v-4 M21 21h-4 M21 21v-4"
+  ),
+  bug: makeIcon(
+    "M8 8h8v9a4 4 0 0 1-8 0V8Z M9 4l3 4 3-4 M3 13h5 M16 13h5 M4 7l4 3 M20 7l-4 3 M4 19l4-3 M20 19l-4-3"
+  ),
+
+  // Servers, Storage & IT Infrastructure
+  server: makeIcon(
+    "M4 4h16v6H4z M4 14h16v6H4z M7 7h.01 M7 17h.01 M11 7h6 M11 17h6"
+  ),
+  "server-2": makeIcon(
+    "M3 4h18v7H3z M3 13h18v7H3z M7 7h.01 M7 16h.01 M11 7h6 M11 16h6"
+  ),
+  "hard-drive": makeIcon(
+    "M3 5h18v14H3z M3 12h18 M7 16h.01 M11 16h.01"
+  ),
+  database: makeIcon(
+    "M12 3c5 0 9 1.3 9 3s-4 3-9 3-9-1.3-9-3 4-3 9-3Z M3 6v12c0 1.7 4 3 9 3s9-1.3 9-3V6 M3 12c0 1.7 4 3 9 3s9-1.3 9-3"
+  ),
+  cloud: makeIcon(
+    "M7 18a5 5 0 0 1-.5-10A7 7 0 0 1 20 10a4 4 0 0 1-1 8H7Z"
+  ),
+  "cloud-upload": makeIcon(
+    "M7 18a5 5 0 0 1-.5-10A7 7 0 0 1 20 10a4 4 0 0 1-1 8H7Z M12 16V10 M9 13l3-3 3 3"
+  ),
+  "brand-virtualbox": makeIcon(
+    "M4 4h16v16H4z M8 8h8v8H8z M4 9H2 M4 15H2 M20 9h2 M20 15h2 M9 4V2 M15 4V2 M9 20v2 M15 20v-2"
+  ),
+
+  // CCTV & Surveillance
+  camera: makeIcon(
+    "M4 7h4l2-3h4l2 3h4a2 2 0 0 1 2 2v10H2V9a2 2 0 0 1 2-2Z M12 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"
+  ),
+  video: makeIcon(
+    "M15 10l6-4v12l-6-4 M3 6h12v12H3z"
+  ),
+  eye: makeIcon(
+    "M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"
+  ),
+  "device-mobile": makeIcon(
+    "M6 2h12v20H6z M11 18h2"
+  ),
+
+  // Software Development
+  code: makeIcon(
+    "m8 8-4 4 4 4 M16 8l4 4-4 4 M14 4l-4 16"
+  ),
+  api: makeIcon(
+    "M4 7h16 M4 17h16 M7 4v6 M17 14v6 M12 7v10 M9 12h6"
+  ),
+  smartphone: makeIcon(
+    "M6 2h12v20H6z M11 18h2"
+  ),
+  layout: makeIcon(
+    "M3 3h18v18H3z M3 9h18 M9 9v12"
+  ),
+  transform: makeIcon(
+    "M4 7h12l-3-3 M20 17H8l3 3 M16 4l3 3-3 3 M8 14l-3 3 3 3"
+  ),
+  "git-branch": makeIcon(
+    "M6 3v12 M18 9v6 M6 9a6 6 0 0 0 6 6h6 M6 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z M18 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z M18 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"
+  ),
+  apps: makeIcon(
+    "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"
+  ),
+
+  // Data Analytics & Business Intelligence
+  chart: makeIcon(
+    "M3 3v18h18 M7 14l4-4 4 3 6-7"
+  ),
+  "chart-bar": makeIcon(
+    "M3 3v18h18 M7 16v-5 M12 16V6 M17 16v-8"
+  ),
+  "chart-dots": makeIcon(
+    "M3 3v18h18 M7 15h.01 M12 10h.01 M17 6h.01 M7 15l5-5 5-4"
+  ),
+  activity: makeIcon(
+    "M22 12h-4l-3 9L9 3l-3 9H2"
+  ),
+  table: makeIcon(
+    "M3 4h18v16H3z M3 10h18 M9 4v16 M15 4v16"
+  ),
+  "file-analytics": makeIcon(
+    "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 17v-3 M12 17v-6 M16 17v-5"
+  ),
+  "arrows-exchange": makeIcon(
+    "M7 7h14l-4-4 M17 17H3l4 4 M17 3l4 4-4 4 M7 13l-4 4 4 4"
+  ),
+  file: makeIcon(
+    "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M8 13h8 M8 17h8"
+  ),
+  layers: makeIcon(
+    "m12 3 9 5-9 5-9-5 9-5Z M3 12l9 5 9-5 M3 16l9 5 9-5"
+  ),
+
+  // IT Support & IT Consulting
+  phone: makeIcon(
+    "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2C10 21 3 14 3 5a2 2 0 0 1 2-2Z"
+  ),
+  map: makeIcon(
+    "m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z M9 3v15 M15 6v15"
+  ),
+  coin: makeIcon(
+    "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z M16 8c-.5-1-1.5-1.5-3-1.5-2 0-3 1-3 2.5s1 2.5 3 2.5 3 1 3 2.5-1 2.5-3 2.5c-1.5 0-2.5-.5-3-1.5 M13 5v14"
+  ),
+  checklist: makeIcon(
+    "M9 6h12 M9 12h12 M9 18h12 M3 6l1 1 2-2 M3 12l1 1 2-2 M3 18l1 1 2-2"
+  ),
+  "clipboard-check": makeIcon(
+    "M9 4h6a2 2 0 0 1 2 2v1H7V6a2 2 0 0 1 2-2Z M7 7H5v15h14V7h-2 M9 14l2 2 4-4"
+  ),
+  headset: makeIcon(
+    "M4 14v-4a8 8 0 0 1 16 0v4 M4 14a2 2 0 0 0 2 2h2v-6H6a2 2 0 0 0-2 2v2Z M20 14a2 2 0 0 1-2 2h-2v-6h2a2 2 0 0 1 2 2v2Z M16 20h-4"
+  ),
+  users: makeIcon(
+    "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M22 21v-2a4 4 0 0 0-3-3.87 M16 3.13a4 4 0 0 1 0 7.75"
+  ),
+  "device-laptop": makeIcon(
+    "M3 5h18v12H3z M2 21h20l-2-4H4l-2 4Z"
+  ),
+  mail: makeIcon(
+    "M3 5h18v14H3z M3 6l9 7 9-7"
+  ),
+  clock: makeIcon(
+    "M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z M12 6v6l4 2"
+  ),
+  zap: makeIcon(
+    "m13 2-3 8h7l-6 12 1-9H5l8-11Z"
+  ),
+  refresh: makeIcon(
+    "M20 7v5h-5 M4 17v-5h5 M5.6 9A7 7 0 0 1 18 6l2 6 M4 12l2 6a7 7 0 0 0 12.4-3"
+  ),
+};
+
 
 const FeatureIcon = ({ name }: { name: string }) => {
   const Icon = FeatureIconMap[name] ?? FeatureIconMap["default"];
@@ -101,9 +337,9 @@ const FeatureIcon = ({ name }: { name: string }) => {
 // ─── Status badge ─────────────────────────────────────────────────────────────
 
 const statusConfig = {
-  live:          { label: "Live",        bg: "bg-emerald-500/15", text: "text-emerald-400", dot: "bg-emerald-400" },
-  "in-progress": { label: "In progress", bg: "bg-amber-500/15",   text: "text-amber-400",   dot: "bg-amber-400"   },
-  archived:      { label: "Archived",    bg: "bg-zinc-500/15",    text: "text-zinc-400",    dot: "bg-zinc-400"    },
+  live: { label: "Live", bg: "bg-emerald-500/15", text: "text-emerald-400", dot: "bg-emerald-400" },
+  "in-progress": { label: "In progress", bg: "bg-amber-500/15", text: "text-amber-400", dot: "bg-amber-400" },
+  archived: { label: "Archived", bg: "bg-zinc-500/15", text: "text-zinc-400", dot: "bg-zinc-400" },
 };
 
 function StatusBadge({ status }: { status: ServiceProject["status"] }) {

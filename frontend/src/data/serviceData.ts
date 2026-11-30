@@ -704,6 +704,510 @@ export const servicesData: Record<string, ServiceData> = {
         "Share what you're trying to build and we'll tell you how we'd approach it — no commitment needed.",
     },
   },
+
+  // ─── Hardware Support ──────────────────────────────────────────────────
+
+  "hardware-support": {
+    slug: "hardware-support",
+    title: "Hardware Support",
+    tagline: "Reliable hardware. Seamless performance. Zero hassle.",
+    description:
+      "From laptop and desktop repairs to complete hardware installations, COREHEX Solutions provides reliable IT hardware support for homes, offices, and businesses. We diagnose, repair, upgrade, and maintain your devices to ensure optimal performance, minimize downtime, and extend hardware lifespan.",
+    heroIcon: "monitor-cog",
+    accentColor: "#0ea5e9",
+    features: [
+      {
+        icon: "laptop",
+        title: "Laptop & Desktop Repair",
+        description:
+          "Professional diagnosis and repair of laptops and desktop computers, including motherboard issues, display replacement, keyboard problems, power failures, and hardware-related faults.",
+      },
+      {
+        icon: "cpu",
+        title: "Hardware Upgrades",
+        description:
+          "Improve system performance with RAM upgrades, SSD installations, storage expansion, processor upgrades, and compatible hardware replacements.",
+      },
+      {
+        icon: "monitor",
+        title: "Display & Peripheral Support",
+        description:
+          "Repair and replacement support for laptop screens, desktop monitors, keyboards, mice, webcams, speakers, and other computer peripherals.",
+      },
+      {
+        icon: "printer",
+        title: "Printer & Scanner Support",
+        description:
+          "Installation, configuration, troubleshooting, and maintenance of office printers, scanners, multifunction devices, and network printing solutions.",
+      },
+      {
+        icon: "settings",
+        title: "Hardware Diagnostics",
+        description:
+          "Detailed hardware inspections and troubleshooting to identify overheating, boot failures, battery issues, power problems, faulty components, and system performance issues.",
+      },
+      {
+        icon: "wrench",
+        title: "Installation & Maintenance",
+        description:
+          "Professional hardware installation, device configuration, preventive maintenance, component replacement, and IT equipment servicing for homes and businesses.",
+      },
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Issue Assessment",
+        description:
+          "We understand your hardware problem, collect device details, and identify the symptoms affecting your laptop, desktop, or peripheral.",
+      },
+      {
+        step: 2,
+        title: "Diagnosis & Quotation",
+        description:
+          "We perform hardware diagnostics, identify faulty components, and provide repair recommendations with estimated costs before proceeding.",
+      },
+      {
+        step: 3,
+        title: "Repair & Replacement",
+        description:
+          "Our technicians carry out the required repairs, component replacements, hardware upgrades, and installations using compatible components.",
+      },
+      {
+        step: 4,
+        title: "Testing & Handover",
+        description:
+          "We thoroughly test the repaired device, verify hardware functionality, and hand it over with recommendations for future maintenance.",
+      },
+    ],
+    benefits: [
+      "Reliable laptop and desktop repair solutions",
+      "Reduced hardware-related downtime",
+      "Cost-effective repair instead of unnecessary replacement",
+      "Improved system performance through hardware upgrades",
+      "Professional on-site and remote technical assistance",
+      "Preventive maintenance for longer device lifespan",
+    ],
+    cta: {
+      heading: "Need reliable hardware support?",
+      subtext:
+        "From a faulty laptop to complete office hardware maintenance, COREHEX Solutions is here to help. Contact us today for expert assistance.",
+    },
+  },
+
+  // ─── Network Security ──────────────────────────────────────────────────
+
+  "network-security": {
+    slug: "network-security",
+    title: "Network Security",
+    tagline: "Secure your network. Protect your business.",
+    description:
+      "COREHEX Solutions delivers comprehensive network security solutions to protect your business infrastructure, connected devices, and sensitive information from unauthorized access and evolving cyber threats. From firewall configuration and VPN protection to intrusion detection and secure wireless networking, we help businesses build a safer, more resilient network environment.",
+    heroIcon: "shield-check",
+    accentColor: "#2563eb",
+    features: [
+      {
+        icon: "shield",
+        title: "Firewall Configuration & Management",
+        description:
+          "Deployment, configuration, and management of hardware and software firewalls to control network traffic, block unauthorized access, and protect internal business resources.",
+      },
+      {
+        icon: "lock",
+        title: "VPN & Secure Remote Access",
+        description:
+          "Secure remote connectivity through site-to-site and client-to-site VPN solutions, allowing employees to access business networks and resources safely from remote locations.",
+      },
+      {
+        icon: "scan-eye",
+        title: "Intrusion Detection & Prevention",
+        description:
+          "Implement IDS and IPS solutions to monitor network traffic, identify suspicious activities, detect potential attacks, and prevent unauthorized network access.",
+      },
+      {
+        icon: "wifi",
+        title: "Wireless Network Security",
+        description:
+          "Secure business Wi-Fi infrastructure with WPA2/WPA3 encryption, access restrictions, guest network isolation, and wireless access point security configurations.",
+      },
+      {
+        icon: "network",
+        title: "Network Access Control",
+        description:
+          "Control who and what can connect to your network through access policies, VLAN segmentation, device restrictions, and secure authentication mechanisms.",
+      },
+      {
+        icon: "activity",
+        title: "Network Monitoring & Threat Analysis",
+        description:
+          "Monitor network activity, analyze traffic patterns, identify unusual behavior, and investigate potential security incidents to maintain a secure network environment.",
+      },
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Network Security Assessment",
+        description:
+          "We evaluate your existing network infrastructure, firewall configurations, connected devices, access permissions, and potential security vulnerabilities.",
+      },
+      {
+        step: 2,
+        title: "Security Planning & Design",
+        description:
+          "We develop a network security strategy based on your business requirements, infrastructure, risk exposure, and operational needs.",
+      },
+      {
+        step: 3,
+        title: "Security Implementation",
+        description:
+          "We configure firewalls, VPN connections, network segmentation, secure wireless access, and intrusion detection mechanisms to strengthen your network defenses.",
+      },
+      {
+        step: 4,
+        title: "Monitoring & Maintenance",
+        description:
+          "We review security events, update configurations, monitor network activity, and recommend improvements to maintain long-term network protection.",
+      },
+    ],
+    benefits: [
+      "Protection against unauthorized network access",
+      "Improved firewall and network security configurations",
+      "Secure remote connectivity for employees",
+      "Reduced exposure to network-based cyber threats",
+      "Better visibility into network activity",
+      "Stronger access control and network segmentation",
+    ],
+    cta: {
+      heading: "Is your business network secure?",
+      subtext:
+        "Protect your business from network vulnerabilities with professional firewall, VPN, wireless security, and network protection solutions from COREHEX Solutions.",
+    },
+  },
+
+  // ─── CCTV Installation ──────────────────────────────────────────────────
+
+  "cctv-installation": {
+    slug: "cctv-installation",
+    title: "CCTV Installation",
+    tagline: "Complete surveillance. Smarter security. Total peace of mind.",
+    description:
+      "COREHEX Solutions delivers end-to-end CCTV surveillance and security solutions for residential, commercial, and industrial environments. From security assessment and camera placement to professional installation, DVR/NVR configuration, remote mobile monitoring, and ongoing maintenance, we build reliable surveillance systems tailored to your property, security requirements, and budget. Protect your premises with intelligent monitoring, dependable recording, and secure access to your cameras anytime, anywhere.",
+
+    heroIcon: "cctv",
+    accentColor: "#0ea5e9",
+
+    features: [
+      {
+        icon: "camera",
+        title: "HD & IP CCTV Camera Installation",
+        description:
+          "Installation of HD analog, Full HD, and IP-based surveillance cameras for homes, offices, retail stores, warehouses, and industrial premises. We plan camera positioning for effective coverage of entrances, exits, parking areas, workspaces, and other critical locations.",
+      },
+      {
+        icon: "video",
+        title: "DVR, NVR & Video Recording Systems",
+        description:
+          "Complete DVR and NVR installation, configuration, and integration with surveillance cameras. We configure recording schedules, motion-based recording, playback, storage capacity, and video management for reliable footage access.",
+      },
+      {
+        icon: "smartphone",
+        title: "Remote Mobile & Desktop Monitoring",
+        description:
+          "Access your CCTV cameras remotely using smartphones, tablets, and computers. We configure secure remote viewing, live camera feeds, playback access, and notifications through compatible surveillance applications.",
+      },
+      {
+        icon: "eye",
+        title: "Smart Surveillance & Motion Detection",
+        description:
+          "Configure motion detection, event-based recording, intrusion alerts, and supported smart surveillance features. Improve security awareness by monitoring important areas and receiving notifications when relevant activity is detected.",
+      },
+      {
+        icon: "network",
+        title: "CCTV Networking & Structured Cabling",
+        description:
+          "Professional CCTV networking with PoE switches, Ethernet cabling, network configuration, IP camera integration, and connectivity troubleshooting. We build organized surveillance infrastructure for individual properties and multi-camera installations.",
+      },
+      {
+        icon: "hard-drive",
+        title: "Storage & Backup Configuration",
+        description:
+          "Configure surveillance-grade storage drives, recording retention settings, storage capacity, and recording management to maintain footage availability according to your security and operational requirements.",
+      },
+      {
+        icon: "settings",
+        title: "CCTV System Upgrade & Integration",
+        description:
+          "Upgrade existing surveillance infrastructure with additional cameras, improved recording equipment, IP camera integration, remote viewing, and compatible security system components.",
+      },
+      {
+        icon: "wrench",
+        title: "CCTV Repair & Annual Maintenance",
+        description:
+          "Troubleshooting and maintenance of cameras, DVR/NVR systems, power supplies, connectors, cabling, network connectivity, and recording equipment. Preventive inspections help maintain reliable surveillance performance.",
+      },
+    ],
+
+    process: [
+      {
+        step: 1,
+        title: "Site Survey & Security Assessment",
+        description:
+          "We assess your property, identify vulnerable areas, understand your security requirements, and determine suitable camera locations, viewing angles, lighting conditions, and coverage requirements.",
+      },
+      {
+        step: 2,
+        title: "System Design & Customized Quotation",
+        description:
+          "We prepare a surveillance solution based on your property layout and budget, recommending suitable camera types, camera quantities, DVR/NVR systems, storage capacity, cabling, and installation requirements.",
+      },
+      {
+        step: 3,
+        title: "Professional Installation & Configuration",
+        description:
+          "We install cameras, route and terminate cables, configure recording equipment, establish network connectivity, adjust camera angles, and set up remote monitoring wherever supported.",
+      },
+      {
+        step: 4,
+        title: "Testing, Training & Handover",
+        description:
+          "We test live camera feeds, recording, playback, motion detection, storage, and remote access. We also guide you through basic system operation and provide the necessary handover details.",
+      },
+    ],
+
+    benefits: [
+      "Improved security for residential and commercial properties",
+      "Customized camera placement and surveillance coverage",
+      "Live camera viewing from compatible mobile devices",
+      "Reliable video recording and playback access",
+      "Scalable CCTV solutions for future expansion",
+      "Better visibility of entrances, exits, and critical areas",
+      "Professional installation and organized cabling",
+      "Ongoing troubleshooting and maintenance support",
+    ],
+
+    cta: {
+      heading: "Let's make your property more secure.",
+      subtext:
+        "Whether you need a single security camera or a complete multi-camera surveillance system, COREHEX Solutions provides professional CCTV design, installation, configuration, and maintenance. Request a site survey and get a customized quotation for your property.",
+    },
+  },
+
+  // ─── Data Analytics ──────────────────────────────────────────────────
+
+  "data-analytics": {
+    slug: "data-analytics",
+    title: "Data Analytics",
+    tagline: "Turn Business Data Into Smarter Decisions.",
+    description:
+      "COREHEX Solutions helps businesses transform raw data into meaningful insights through data analysis, interactive dashboards, reporting, and data visualization. We help you understand business performance, identify trends, monitor key metrics, and make informed decisions using your existing business data.",
+
+    heroIcon: "chart-dots",
+    accentColor: "#8b5cf6",
+
+    features: [
+      {
+        icon: "database",
+        title: "Data Collection & Integration",
+        description:
+          "Collect, organize, and combine data from spreadsheets, databases, business applications, and multiple data sources."
+      },
+      {
+        icon: "chart",
+        title: "Business Intelligence & Reporting",
+        description:
+          "Create meaningful business reports that help track performance, understand trends, and support better decision-making."
+      },
+      {
+        icon: "chart-dots",
+        title: "Interactive Dashboards",
+        description:
+          "Build easy-to-understand dashboards to monitor business KPIs, sales performance, operations, and important metrics."
+      },
+      {
+        icon: "layers",
+        title: "Data Cleaning & Transformation",
+        description:
+          "Improve data quality by organizing records, removing duplicates, handling inconsistencies, and preparing data for analysis."
+      },
+      {
+        icon: "file",
+        title: "Automated Reporting",
+        description:
+          "Reduce repetitive manual reporting through structured reporting workflows and automated data updates where supported."
+      },
+      {
+        icon: "activity",
+        title: "Trend & Performance Analysis",
+        description:
+          "Analyze historical business data to identify patterns, performance changes, opportunities, and areas that need attention."
+      },
+      {
+        icon: "cloud",
+        title: "Data Management",
+        description:
+          "Organize business information using suitable databases, cloud platforms, and structured data storage solutions."
+      },
+      {
+        icon: "code",
+        title: "Custom Data Solutions",
+        description:
+          "Develop tailored data processing scripts, reporting tools, and integrations based on your business requirements."
+      }
+    ],
+
+    process: [
+      {
+        step: 1,
+        title: "Requirement & Data Assessment",
+        description:
+          "Understand your business objectives, reporting requirements, available data sources, and the key metrics you want to monitor."
+      },
+      {
+        step: 2,
+        title: "Data Preparation",
+        description:
+          "Collect, clean, organize, and transform the available data into a consistent and analysis-ready format."
+      },
+      {
+        step: 3,
+        title: "Analysis & Dashboard Development",
+        description:
+          "Analyze the prepared data and develop meaningful reports, visualizations, and dashboards around your business goals."
+      },
+      {
+        step: 4,
+        title: "Delivery & Ongoing Support",
+        description:
+          "Deliver the completed reporting solution, explain how to use it, and provide updates or improvements as required."
+      }
+    ],
+
+    benefits: [
+      "Better visibility into business performance",
+      "Data-driven business decision-making",
+      "Clear and interactive performance dashboards",
+      "Reduced manual reporting effort",
+      "Improved data organization and quality",
+      "Identification of business trends and opportunities",
+      "Centralized reporting across multiple data sources",
+      "Scalable analytics solutions for growing businesses"
+    ],
+
+    cta: {
+      heading: "Make Your Business Data Work Smarter",
+      subtext:
+        "From business reports to interactive dashboards, COREHEX Solutions helps you turn scattered data into useful business insights. Let's discuss your data analytics requirements."
+    }
+  },
+
+  // ─── Bussiness Intelligence ──────────────────────────────────────────────────
+
+
+  "business-intelligence": {
+    slug: "business-intelligence",
+    title: "Business Intelligence",
+    tagline: "Transform Business Data Into Actionable Insights.",
+    description:
+      "COREHEX Solutions provides Business Intelligence solutions that help businesses convert data into meaningful insights for better decision-making. We develop interactive dashboards, business reports, KPI monitoring systems, and data visualization solutions to help you understand performance, identify trends, and improve operational efficiency.",
+
+    heroIcon: "chart-dots",
+    accentColor: "#0ea5e9",
+
+    features: [
+      {
+        icon: "chart",
+        title: "Business Intelligence Dashboards",
+        description:
+          "Develop interactive dashboards that provide a clear overview of business performance, operations, sales, and important metrics."
+      },
+      {
+        icon: "activity",
+        title: "KPI Monitoring & Tracking",
+        description:
+          "Monitor key performance indicators through structured reports and visual dashboards to measure progress toward business goals."
+      },
+      {
+        icon: "database",
+        title: "Data Integration",
+        description:
+          "Combine information from spreadsheets, databases, business applications, and multiple data sources into unified reporting solutions."
+      },
+      {
+        icon: "chart-dots",
+        title: "Data Visualization",
+        description:
+          "Present complex business information through easy-to-understand charts, graphs, tables, and visual reports."
+      },
+      {
+        icon: "file",
+        title: "Business Reporting",
+        description:
+          "Create structured management reports covering sales, finance, operations, customer activity, and business performance."
+      },
+      {
+        icon: "refresh",
+        title: "Automated Reporting",
+        description:
+          "Simplify repetitive reporting tasks with automated data refreshes and reporting workflows where supported."
+      },
+      {
+        icon: "layers",
+        title: "Performance Analysis",
+        description:
+          "Compare business results, identify performance gaps, and understand trends to support informed business decisions."
+      },
+      {
+        icon: "cloud",
+        title: "BI Solution Integration",
+        description:
+          "Implement suitable business intelligence tools and connect reporting solutions with your existing business systems."
+      }
+    ],
+
+    process: [
+      {
+        step: 1,
+        title: "Business Requirement Analysis",
+        description:
+          "Understand your business objectives, reporting needs, available data sources, and the KPIs required for monitoring performance."
+      },
+      {
+        step: 2,
+        title: "Data Collection & Integration",
+        description:
+          "Gather information from relevant sources, organize datasets, and prepare consistent data for business reporting."
+      },
+      {
+        step: 3,
+        title: "Dashboard & Report Development",
+        description:
+          "Build interactive dashboards, visual reports, and KPI tracking solutions based on your business requirements."
+      },
+      {
+        step: 4,
+        title: "Deployment & Support",
+        description:
+          "Deploy the BI solution, guide your team on its usage, and provide ongoing maintenance and improvements as required."
+      }
+    ],
+
+    benefits: [
+      "Better visibility into overall business performance",
+      "Faster and more informed decision-making",
+      "Centralized business reporting and dashboards",
+      "Improved KPI monitoring and tracking",
+      "Reduced manual reporting effort",
+      "Clear visualization of business trends",
+      "Better understanding of operational performance",
+      "Scalable reporting solutions for growing businesses"
+    ],
+
+    cta: {
+      heading: "Make Smarter Decisions With Business Intelligence",
+      subtext:
+        "Turn your business information into meaningful insights with interactive dashboards, KPI monitoring, and customized reporting solutions from COREHEX Solutions. Let's discuss your BI requirements."
+    }
+  },
+
 };
 
 export const getServiceData = (slug: string): ServiceData | null => {
