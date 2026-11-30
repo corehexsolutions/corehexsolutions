@@ -48,7 +48,7 @@ const serviceCategories: ServiceCategory[] = [
         icon: Server,
         title: "Hardware Support",
         description: "Comprehensive hardware maintenance, repair, and upgrades for all your IT equipment including servers, workstations, and peripherals.",
-        slug: "it-infrastructure",
+        slug: "hardware-support",
       },
       {
         icon: Headphones,
@@ -86,7 +86,7 @@ const serviceCategories: ServiceCategory[] = [
         icon: Shield,
         title: "Network Security",
         description: "Comprehensive network security solutions including firewalls, intrusion detection, and vulnerability assessments.",
-        slug: "cybersecurity",
+        slug: "network-security",
       },
       {
         icon: Lock,
@@ -95,16 +95,10 @@ const serviceCategories: ServiceCategory[] = [
         slug: "cybersecurity",
       },
       {
-        icon: Network,
-        title: "Endpoint Security",
-        description: "Secure all endpoints including laptops, desktops, and mobile devices with advanced protection solutions.",
-        slug: "cybersecurity",
-      },
-      {
         icon: Camera,
         title: "CCTV Installation",
         description: "Professional CCTV system design, installation, and monitoring for comprehensive physical security.",
-        // no slug — no detail page yet
+        slug: "cctv-installation",
       },
       {
         icon: Eye,
@@ -126,22 +120,16 @@ const serviceCategories: ServiceCategory[] = [
         slug: "data-solutions",
       },
       {
-        icon: CloudCog,
-        title: "Backup and Disaster Recovery",
-        description: "Automated backup solutions and disaster recovery planning to ensure business continuity.",
-        slug: "data-solutions",
-      },
-      {
         icon: BarChart3,
         title: "Data Analytics",
         description: "Transform raw data into actionable insights with advanced analytics and visualization tools.",
-        slug: "data-solutions",
+        slug: "data-analytics",
       },
       {
         icon: LineChart,
         title: "Business Intelligence",
         description: "BI solutions to help you make data-driven decisions and gain competitive advantage.",
-        slug: "data-solutions",
+        slug: "business-intelligence",
       },
       {
         icon: Wifi,
